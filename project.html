@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Task Reminder Project</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="project.css" />
+  </head>
+
+  <body>
+    <h1 class="title">Task Reminder App</h1>
+
+    <form class="newTask">
+      <div class="section-title">
+        <h2>Add New Task</h2>
+      </div>
+
+      <div class="field">
+        <!-- Task -->
+        <label for="task">Task</label>
+        <input
+          type="text"
+          id="task"
+          name="task"
+          placeholder="Enter your task"
+        />
+      </div>
+
+      <div class="field date-time">
+        <!-- DUE DATE -->
+        <label for="date">Due Date</label>
+        <input type="date" id="date" name="date" />
+
+        <!-- TIME -->
+        <label for="time">Time</label>
+        <input type="time" id="time" name="time" />
+      </div>
+
+      <!-- PRIORITY -->
+      <div class="field priority">
+        <label class="priority-label">Priority</label>
+
+        <div class="priority-options">
+          <label>
+            <input type="radio" name="priority" value="high" />
+            High
+          </label>
+
+          <label>
+            <input type="radio" name="priority" value="medium" />
+            Medium
+          </label>
+
+          <label>
+            <input type="radio" name="priority" value="low" />
+            Low
+          </label>
+        </div>
+      </div>
+
+      <!-- SUBMIT -->
+      <div class="actions">
+        <button type="submit">Add Task</button>
+      </div>
+    </form>
+
+    <div class="table-contents">
+      <div class="Tasks-column">Task</div>
+      <div class="date-columns">Due Date</div>
+      <div class="time-columns">Time</div>
+      <div class="priority-columns">Priority</div>
+      <div class="status-columns">Status</div>
+      <div class="task-deletion">Delete</div>
+    </div>
+  </body>
+  </html>
+  
+
